@@ -35,8 +35,17 @@ docker compose up --build
 처음 빌드는 몇 분 걸립니다. 다 켜지면 **http://localhost:3000** 을 엽니다 (API 문서: http://localhost:8000/docs).
 반드시 `localhost` 로 여세요 (`127.0.0.1` 로 열면 결제 후 돌아오는 주소가 달라집니다).
 
-- 로그인 화면의 **'데이터셋(아마존) 사용자로 로그인'** 에서 학습 데이터의 실제 사용자 3명 중 하나로 바로 들어갈 수 있습니다
-  (구매 기록·리뷰·영양제함이 채워져 있어 개인 추천을 바로 볼 수 있음).
+- **테스트 계정 3개**가 서버를 처음 켤 때 자동으로 만들어집니다. 학습 데이터의 실제 사용자 3명이라 구매 기록(주문)·리뷰·
+  영양제함·관심이 채워져 있고, 홈에서 그 사람의 학습 벡터로 개인 추천이 나옵니다. 로그인 화면의
+  **'데이터셋(아마존) 사용자로 로그인'** 에서 고르면 바로 들어가고, 이메일 로그인으로도 됩니다.
+
+  | 이메일 | 비밀번호 | 모델 사용자 ID |
+  |---|---|---|
+  | amazon1@example.com | `oni-f4AzS-V_zO5waqxj` | AGTMX7DFJLYO4AUMQHKRZUXJUPMQ |
+  | amazon2@example.com | `oni-XmZ82SPqAXdBcuUi` | AGKFN3OIHJSJV6F3V43G76POBJUA |
+  | amazon3@example.com | `oni-_31zjz3p1a_g7I5k` | AG7Q3GE2X4D3MV4QWMCYLUYRZF4Q |
+
+  계정 정보는 `api/data/amazon/demo_users.json`, 주문·리뷰는 `api/data/amazon/reviews.sqlite` 에서 만들어집니다 (`api/app/seed.py`).
 - 회원 DB는 Docker 볼륨 `oni-db` 에 남습니다. 처음 상태로 돌리려면 `docker compose down -v`.
 - 테스트: `docker compose exec api pytest`
 
