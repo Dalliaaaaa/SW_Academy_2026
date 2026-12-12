@@ -1,0 +1,25 @@
+goal_id,name_en,name_ko
+immune,immune support,면역
+energy,energy and fatigue,에너지·피로
+sleep,sleep,수면
+stress_mood,stress and mood,스트레스·기분
+heart_circulation,heart and circulation,심혈관·혈행
+blood_sugar,blood sugar,혈당
+bone,bone health,뼈
+joint,joint health,관절
+muscle,muscle and exercise,근육·운동
+digestive,digestive and gut health,장·소화
+liver,liver health,간
+eye,eye health,눈
+skin_hair,"skin, hair and nails",피부·모발·손톱
+brain,memory and cognition,기억·인지
+weight,weight management,체중·체지방
+womens,women's and prenatal health,여성·임신
+mens,men's and prostate health,남성·전립선
+urinary,urinary tract health,요로
+thyroid,thyroid health,갑상선
+blood,blood health,혈액(빈혈)
+oral,oral health,구강
+antioxidant,antioxidant,항산화
+respiratory,respiratory health,호흡기
+hydration,hydration and electrolytes,수분·전해질

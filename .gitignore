@@ -1,0 +1,18 @@
+.DS_Store
+node_modules/
+.next/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# 비밀 키
+.env
+.env.local
+
+# 실행하면 생기는 것
+api/data/service.db
+api/data/raw/
+
+# 예전 백업
+_backup_before_redesign/

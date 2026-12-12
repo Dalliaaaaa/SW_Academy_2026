@@ -1,0 +1,23 @@
+[
+  {
+    "model_user_id": "AGTMX7DFJLYO4AUMQHKRZUXJUPMQ",
+    "email": "amazon1@example.com",
+    "password": "oni-f4AzS-V_zO5waqxj",
+    "nickname": "아마존1_UPMQ",
+    "reviews_version": 2
+  },
+  {
+    "model_user_id": "AGKFN3OIHJSJV6F3V43G76POBJUA",
+    "email": "amazon2@example.com",
+    "password": "oni-XmZ82SPqAXdBcuUi",
+    "nickname": "아마존2_BJUA",
+    "reviews_version": 2
+  },
+  {
+    "model_user_id": "AG7Q3GE2X4D3MV4QWMCYLUYRZF4Q",
+    "email": "amazon3@example.com",
+    "password": "oni-_31zjz3p1a_g7I5k",
+    "nickname": "아마존3_ZF4Q",
+    "reviews_version": 2
+  }
+]

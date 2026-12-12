@@ -1,0 +1,32 @@
+routine_id,name_ko,name_en,ingredients,basis
+bone,뼈 건강 스택,bone health stack,vitamin_d|vitamin_k|calcium|magnesium|boron,common_stack_draft
+joint,관절 스택,joint support stack,glucosamine|chondroitin|msm|collagen|hyaluronic_acid|boswellia|turmeric,common_stack_draft
+inflammation,염증 관리 스택,inflammation support stack,turmeric|boswellia|omega_3|ginger|serrapeptase|white_willow,common_stack_draft
+sleep,수면 스택,sleep stack,melatonin|magnesium|l_theanine|valerian|chamomile|gaba|glycine|tart_cherry,common_stack_draft
+stress,스트레스·기분 스택,stress and mood stack,ashwagandha|rhodiola|l_theanine|holy_basil|five_htp|st_johns_wort|gaba,common_stack_draft
+immune_daily,면역 기본 스택,daily immune stack,vitamin_c|zinc|vitamin_d|selenium,common_stack_draft
+immune_season,환절기 면역 스택,seasonal immune stack,elderberry|echinacea|propolis|oregano_oil|olive_leaf|astragalus,common_stack_draft
+gut,장 건강 스택,gut health stack,probiotics|prebiotics|digestive_enzymes|psyllium|l_glutamine|aloe_vera|slippery_elm|marshmallow_root,common_stack_draft
+heart,심혈관·콜레스테롤 스택,heart and cholesterol stack,omega_3|coq10|red_yeast_rice|garlic|nattokinase,common_stack_draft
+circulation,혈행·혈압 스택,circulation and blood pressure stack,beet_root|l_arginine|citrulline|hawthorn|nattokinase|potassium,common_stack_draft
+blood_sugar,혈당 스택,blood sugar stack,berberine|chromium|cinnamon|alpha_lipoic_acid,common_stack_draft
+energy,에너지·피로 스택,energy stack,vitamin_b_complex|vitamin_b12|coq10|cordyceps|red_ginseng|rhodiola,common_stack_draft
+blood_iron,빈혈·철분 스택,iron and blood stack,iron|vitamin_c|folate|vitamin_b12|beef_liver,common_stack_draft
+brain,집중·기억 스택,focus and memory stack,omega_3|lion_s_mane|ginkgo|alpha_gpc|choline|tyrosine,common_stack_draft
+eye,눈 건강 스택,eye health stack,lutein|astaxanthin|bilberry|vitamin_a,common_stack_draft
+skin_hair,피부·모발 스택,skin and hair stack,collagen|biotin|hyaluronic_acid|keratin|vitamin_e,common_stack_draft
+workout,운동 수행 스택,workout performance stack,creatine|citrulline|l_arginine|beet_root|taurine,common_stack_draft
+recovery,운동 회복 스택,workout recovery stack,bcaa|l_glutamine|creatine|magnesium|electrolytes|tart_cherry,common_stack_draft
+weight,체중 관리 스택,weight management stack,green_tea_extract|garcinia|cla|apple_cider_vinegar|l_carnitine|raspberry_ketone|green_coffee|mct_oil,common_stack_draft
+liver,간 건강 스택,liver support stack,milk_thistle|nac|dandelion|alpha_lipoic_acid,common_stack_draft
+prenatal,임신 준비·임신 스택,prenatal stack,folate|iron|omega_3|choline|iodine,common_stack_draft
+menopause,갱년기 여성 스택,menopause support stack,black_cohosh|red_clover|dong_quai|gamma_linolenic_acid|dim,common_stack_draft
+hormone_women,여성 호르몬 균형 스택,women's hormone balance stack,inositol|vitex|dim|berberine,common_stack_draft
+mens_vitality,남성 활력 스택,men's vitality stack,tongkat_ali|maca|fenugreek|shilajit|fadogia|zinc,common_stack_draft
+prostate,전립선·요로 스택,prostate and urinary stack,saw_palmetto|nettle|cranberry|uva_ursi,common_stack_draft
+antioxidant,항산화·노화 관리 스택,antioxidant and healthy aging stack,resveratrol|quercetin|astaxanthin|pine_bark|grape_seed|alpha_lipoic_acid,common_stack_draft
+greens,그린·디톡스 스택,greens and detox stack,spirulina|chlorella|greens_blend|moringa|chlorophyll|sea_moss,common_stack_draft
+mushroom,버섯 스택,functional mushroom stack,reishi|lion_s_mane|cordyceps|mushroom_blend,common_stack_draft
+hydration,수분·전해질 스택,hydration stack,electrolytes|potassium|magnesium,common_stack_draft
+thyroid,갑상선 스택,thyroid support stack,iodine|selenium|tyrosine|sea_moss,common_stack_draft
+respiratory,호흡기 스택,respiratory support stack,nac|mullein|quercetin,common_stack_draft

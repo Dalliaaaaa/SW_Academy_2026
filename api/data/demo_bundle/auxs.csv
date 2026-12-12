@@ -1,0 +1,112 @@
+aux_id,name,aux_type
+brand:greenleaf,Greenleaf,brand
+ingredient:vitamin_d,Vitamin D,ingredient
+form:softgel,softgel,form
+category:vitamins,Vitamins,category
+family:greenleaf_vitamin_d3,Greenleaf Vitamin D3,family
+brand:nordvita,Nordvita,brand
+form:tablet,tablet,form
+family:nordvita_vitamin_d3,Nordvita Vitamin D3,family
+ingredient:vitamin_k,Vitamin K,ingredient
+form:capsule,capsule,form
+family:greenleaf_vitamin_k2_mk_7,Greenleaf Vitamin K2 (MK-7),family
+brand:pureroot,PureRoot,brand
+form:liquid,liquid,form
+family:pureroot_vitamin_k2_d3_drops,PureRoot Vitamin K2 + D3 Drops,family
+brand:sunfield,Sunfield,brand
+ingredient:magnesium,Magnesium,ingredient
+category:minerals,Minerals,category
+family:sunfield_magnesium_glycinate,Sunfield Magnesium Glycinate,family
+family:nordvita_magnesium_citrate,Nordvita Magnesium Citrate,family
+brand:oakwell,Oakwell,brand
+ingredient:calcium,Calcium,ingredient
+ingredient:zinc,Zinc,ingredient
+family:oakwell_calcium_magnesium_zinc_d3,Oakwell Calcium Magnesium Zinc + D3,family
+family:sunfield_calcium_citrate,Sunfield Calcium Citrate,family
+brand:bluepeak,Bluepeak,brand
+ingredient:manganese,Manganese,ingredient
+family:bluepeak_manganese,Bluepeak Manganese,family
+ingredient:boron,Boron,ingredient
+family:pureroot_boron,PureRoot Boron,family
+ingredient:omega_3_fatty_acids_epa_dha,Omega-3 Fatty Acids (EPA/DHA),ingredient
+category:fish_oil_omegas,Fish Oil & Omegas,category
+family:nordvita_triple_strength_fish_oil_omega_3,Nordvita Triple Strength Fish Oil Omega-3,family
+family:bluepeak_antarctic_krill_oil,Bluepeak Antarctic Krill Oil,family
+family:greenleaf_algae_omega_3_vegan,Greenleaf Algae Omega-3 (Vegan),family
+ingredient:probiotics,Probiotics,ingredient
+category:probiotics,Probiotics,category
+family:oakwell_probiotic,Oakwell Probiotic,family
+family:sunfield_daily_probiotic,Sunfield Daily Probiotic,family
+ingredient:multivitamin_blend,Multivitamin Blend,ingredient
+ingredient:vitamin_c,Vitamin C,ingredient
+category:multivitamins,Multivitamins,category
+family:nordvita_daily_multivitamin,Nordvita Daily Multivitamin,family
+ingredient:iron,Iron,ingredient
+ingredient:folate_vitamin_b9,Folate (Vitamin B9),ingredient
+family:oakwell_women_s_daily_multivitamin,Oakwell Women's Daily Multivitamin,family
+target:women,women,target
+form:gummy,gummy,form
+family:sunfield_kids_multivitamin_gummies,Sunfield Kids Multivitamin Gummies,family
+target:children,children,target
+family:pureroot_prenatal_multivitamin_with_dha,PureRoot Prenatal Multivitamin with DHA,family
+target:pregnant,pregnant,target
+family:greenleaf_vitamin_c,Greenleaf Vitamin C,family
+family:bluepeak_buffered_vitamin_c,Bluepeak Buffered Vitamin C,family
+family:oakwell_zinc_picolinate,Oakwell Zinc Picolinate,family
+ingredient:lutein,Lutein,ingredient
+category:eye_health,Eye Health,category
+family:nordvita_lutein,Nordvita Lutein,family
+family:sunfield_lutein_zeaxanthin,Sunfield Lutein + Zeaxanthin,family
+ingredient:bilberry,Bilberry,ingredient
+family:pureroot_bilberry_extract,PureRoot Bilberry Extract,family
+ingredient:astaxanthin,Astaxanthin,ingredient
+family:bluepeak_astaxanthin,Bluepeak Astaxanthin,family
+ingredient:vitamin_a,Vitamin A,ingredient
+family:greenleaf_beta_carotene_vitamin_a_10,Greenleaf Beta Carotene Vitamin A 10,family
+ingredient:melatonin,Melatonin,ingredient
+category:sleep,Sleep,category
+family:oakwell_melatonin,Oakwell Melatonin,family
+ingredient:l_theanine,L-Theanine,ingredient
+family:sunfield_sleep_support_with_melatonin_l_theanine,Sunfield Sleep Support with Melatonin & L-Theanine,family
+category:mood_stress,Mood & Stress,category
+family:nordvita_l_theanine,Nordvita L-Theanine,family
+ingredient:ashwagandha,Ashwagandha,ingredient
+family:pureroot_ashwagandha,PureRoot Ashwagandha,family
+family:bluepeak_iron_bisglycinate,Bluepeak Iron Bisglycinate,family
+family:greenleaf_methyl_folate,Greenleaf Methyl Folate,family
+ingredient:vitamin_b12,Vitamin B12,ingredient
+form:lozenge,lozenge,form
+family:oakwell_vitamin_b12,Oakwell Vitamin B12,family
+ingredient:collagen,Collagen,ingredient
+form:powder,powder,form
+category:beauty,Beauty,category
+family:nordvita_marine_collagen_peptides,Nordvita Marine Collagen Peptides,family
+ingredient:biotin_vitamin_b7,Biotin (Vitamin B7),ingredient
+family:sunfield_biotin_10,Sunfield Biotin 10,family
+ingredient:hyaluronic_acid,Hyaluronic Acid,ingredient
+family:pureroot_hyaluronic_acid,PureRoot Hyaluronic Acid,family
+ingredient:glucosamine,Glucosamine,ingredient
+ingredient:chondroitin,Chondroitin,ingredient
+category:joint,Joint,category
+family:bluepeak_glucosamine_chondroitin_msm,Bluepeak Glucosamine Chondroitin MSM,family
+ingredient:turmeric_curcumin,Turmeric (Curcumin),ingredient
+family:greenleaf_turmeric_curcumin,Greenleaf Turmeric Curcumin,family
+ingredient:coenzyme_q10,Coenzyme Q10,ingredient
+category:heart,Heart,category
+family:oakwell_coq10,Oakwell CoQ10,family
+ingredient:milk_thistle_silymarin,Milk Thistle (Silymarin),ingredient
+category:liver,Liver,category
+family:nordvita_milk_thistle,Nordvita Milk Thistle,family
+ingredient:elderberry,Elderberry,ingredient
+category:immune,Immune,category
+family:sunfield_elderberry_syrup_with_zinc,Sunfield Elderberry Syrup with Zinc,family
+ingredient:selenium,Selenium,ingredient
+family:pureroot_selenium,PureRoot Selenium,family
+ingredient:creatine,Creatine,ingredient
+category:sports,Sports,category
+family:bluepeak_creatine_monohydrate,Bluepeak Creatine Monohydrate,family
+ingredient:yohimbe_yohimbine,Yohimbe (Yohimbine),ingredient
+category:men_s_health,Men's Health,category
+family:oakwell_yohimbe_bark_extract,Oakwell Yohimbe Bark Extract,family
+ingredient:vitamin_e,Vitamin E,ingredient
+family:greenleaf_vitamin_e,Greenleaf Vitamin E,family

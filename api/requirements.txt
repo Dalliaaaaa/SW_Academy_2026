@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+numpy>=1.26
+pydantic[email]>=2.7
+sqlalchemy>=2.0
+alembic>=1.13
+httpx>=0.27
+pytest>=8
+# PostgreSQL 을 쓸 때: psycopg[binary]>=3.2

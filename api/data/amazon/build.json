@@ -1,0 +1,29 @@
+{
+  "createdAt": "2026-12-11T06:12:09+00:00",
+  "modelVersion": "20261208-212522_spike",
+  "bundle": "/Users/jjummi/Downloads/export_supplement_v2",
+  "sources": [
+    {
+      "path": "/Users/jjummi/Downloads/supplement-kg-v2/data/supplement/raw/interactions.jsonl",
+      "size": 1471155094,
+      "mtime": 1796158676.0
+    }
+  ],
+  "seed": 2026,
+  "counts": {
+    "lines": 4748121,
+    "kept": 3603791,
+    "other_items": 1144330,
+    "bad": 0,
+    "model_user_reviews": 294988
+  },
+  "items_with_reviews": 18129,
+  "items": 18129,
+  "sqlite_mb": 85.2,
+  "demo_users": [
+    "AGTMX7DFJLYO4AUMQHKRZUXJUPMQ",
+    "AGKFN3OIHJSJV6F3V43G76POBJUA",
+    "AG7Q3GE2X4D3MV4QWMCYLUYRZF4Q"
+  ],
+  "note": "리뷰 본문은 원본 파일(sources)에서 읽는다. 원본을 옮기면 서버가 다음에 켜질 때 다시 만든다"
+}

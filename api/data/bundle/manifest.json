@@ -1,0 +1,108 @@
+{
+  "formatVersion": 2,
+  "modelVersion": "20261208-212522_spike",
+  "dataset": "supplement_v2",
+  "createdAt": "2026-12-09T14:18:02+09:00",
+  "score": "dot",
+  "scoreNote": "점수 = 사용자 벡터 · 상품 벡터 (내적). 클수록 추천한다. 벡터는 정규화하지 않았다 (코사인이 아니다)",
+  "normalized": false,
+  "dtype": "float32",
+  "byteOrder": "little",
+  "layout": "row-major",
+  "dim": 64,
+  "users": {
+    "vectors": "user_emb.f32",
+    "ids": "user_ids.txt",
+    "rows": 15593
+  },
+  "items": {
+    "vectors": "item_emb.f32",
+    "ids": "item_ids.txt",
+    "rows": 18129
+  },
+  "auxs": {
+    "vectors": "aux_emb.f32",
+    "ids": "aux_ids.txt",
+    "rows": 7383,
+    "score": "cosine",
+    "note": "aux 벡터 = 같은 계산(사용자·상품 벡터를 만든 전파)의 KG 노드 중 상품이 아닌 것. 학습은 사용자와 aux의 점수를 매기지 않았다 (점수 학습은 사용자·상품만). 정렬 학습이 사용자·상품·aux 벡터를 길이 1로 만든 뒤의 코사인을 그 텍스트 벡터의 코사인에 맞추도록 학습했으므로, aux는 상품·사용자 벡터와 코사인으로 비교한다 (내적 순위로 쓰지 않는다). aux_ids.txt의 n번째 줄 = auxs.csv의 n번째 행"
+  },
+  "idsNote": "ids 파일의 n번째 줄이 벡터 파일 n번째 행의 원래 ID다 (원본 데이터의 user_id, item_id, aux_id)",
+  "sample": {
+    "file": "sample_scores.csv",
+    "users": "train 상품 수가 적은·중간·많은 사용자 3명 (10%, 50%, 90% 지점)",
+    "top": 5,
+    "excluded": "그 사용자가 데이터(train, valid, test)에서 산 상품",
+    "scoreNote": "float32 벡터를 float64로 내적한 값"
+  },
+  "purchases": {
+    "file": "purchases.txt",
+    "note": "n번째 줄 = 사용자 n행이 데이터(train, valid, test)에서 산 상품의 행 번호. 오름차순, 공백 구분"
+  },
+  "attributes": {
+    "files": [
+      "items.csv",
+      "kg.csv",
+      "auxs.csv",
+      "relations.csv"
+    ],
+    "rows": {
+      "items.csv": 18129,
+      "kg.csv": 142190,
+      "auxs.csv": 7383,
+      "relations.csv": 14
+    },
+    "note": "「데이터 명세서」 형식과 ID. 학습에 쓴 prep에서 만들어 모델이 아는 상품만 들어 있다. items.csv의 n번째 행 = 상품 n행"
+  },
+  "source": {
+    "run": "data/supplement_v2/train/20261208-212522_spike",
+    "prepVersion": "v1",
+    "profileVersion": "v1_claude-haiku-5-5",
+    "embedding": "simcse-roberta-large",
+    "config": "spike.json",
+    "bestEpoch": 220,
+    "trainGitCommit": "a7e0a62481825b8a45b192c00657ee129e3e5149",
+    "test": {
+      "recall@10": 0.05683875343000112,
+      "recall@20": 0.08739073171936304,
+      "recall@40": 0.1301618362297334,
+      "ndcg@10": 0.041614134719297,
+      "ndcg@20": 0.051918130098722697,
+      "ndcg@40": 0.06411101261754354
+    }
+  },
+  "export": {
+    "tool": "tools/export_embeddings.py",
+    "gitCommit": "aa61e3ab4afb0b017737abbdb74c36437e237c5c",
+    "gitDirty": false
+  },
+  "check": {
+    "testFromFiles": {
+      "recall@10": 0.05683875343000112,
+      "recall@20": 0.08739073171936304,
+      "recall@40": 0.1301618362297334,
+      "ndcg@10": 0.041614134719297,
+      "ndcg@20": 0.051918130098722697,
+      "ndcg@40": 0.06411101261754354
+    },
+    "maxAbsDiff": 0.0,
+    "tolerance": 0.0001,
+    "auxFromFiles": {
+      "maxAbsDiff": 0.0
+    }
+  },
+  "sha256": {
+    "user_emb.f32": "sha256:dfbe601f6796d9100f793db2191ca4cff18eebb9d634c361fa194ed93579cf8b",
+    "item_emb.f32": "sha256:470a17a8daf194f9ab01448bb57bc1a6f205fa51141896817296737b134a7340",
+    "user_ids.txt": "sha256:342bd3ea6e5905b6a5a96c986a57c8456fabcbcc1bba1d16f70d45028a5f1ff8",
+    "item_ids.txt": "sha256:6d2d0be934c835d96232438818824fd9100a987a6aea1c3dbe5dd4d9bc68fd01",
+    "sample_scores.csv": "sha256:118332554667ebe5e3d40d54a4de08567af3535b2e77c6cc60012e6c647b0198",
+    "purchases.txt": "sha256:53c152ae6bd7dfec11deb6786d1b010ff40deb35520750ea99674b29a367e117",
+    "items.csv": "sha256:18686db397f8626a2e400e220db8daee1ef75c9b88789ea89176989793c24343",
+    "kg.csv": "sha256:49ab6246e3dde759ce4c56dbc5008b816d176fca5edecd55c952f2b7aff598e8",
+    "auxs.csv": "sha256:b8e288e8d12ecbbf3011687f897e28f9a2ca3e61f459b847622e7b84bae76081",
+    "relations.csv": "sha256:91477b30bf71c60b1883a76cb1abe1e81de34dcc2a0614e8b82c1eb929a17c0a",
+    "aux_emb.f32": "sha256:49d35a69f9540495240d57ff13efc94a31ba9fb46218a84f0f7184742e8a4b0c",
+    "aux_ids.txt": "sha256:cc58aa186e1956572af4a8bb109793c3292df4a223a58d584f6cd7ab4f3a790e"
+  }
+}

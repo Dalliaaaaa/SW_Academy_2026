@@ -1,0 +1,22 @@
+{
+  "formatVersion": 2,
+  "modelVersion": "demo",
+  "dataset": "supplement_v2_demo",
+  "score": "dot",
+  "normalized": false,
+  "dtype": "float32",
+  "byteOrder": "little",
+  "layout": "row-major",
+  "dim": 32,
+  "users": {
+    "vectors": "user_emb.f32",
+    "ids": "user_ids.txt",
+    "rows": 83
+  },
+  "items": {
+    "vectors": "item_emb.f32",
+    "ids": "item_ids.txt",
+    "rows": 47
+  },
+  "note": "DEMO: made-up products, fictional brands and purchases (tools/make_demo_bundle.py)"
+}

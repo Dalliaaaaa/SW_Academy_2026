@@ -1,0 +1,15 @@
+relation,head_type,tail_type,sentence,reverse_sentence
+claims_benefit,item,aux,{head} is marketed for {tails},{tail} is a benefit claimed by {head}
+complements,aux,aux,{head} is commonly taken together with {tails},{tail} is commonly taken together with {head}
+contains_ingredient,item,aux,{head} contains {tails},{tail} is an ingredient in {head}
+has_brand_form,item,aux,{head} is part of the {tails} range,{tail} is a brand range that includes {head}
+has_category_form,item,aux,{head} is a {tails} product,{tail} is a product type that includes {head}
+has_diet_attribute,item,aux,{head} is labeled as {tails},{tail} is a dietary label of {head}
+has_form,item,aux,{head} comes in the form of {tails},{tail} is the dosage form of {head}
+has_kr_function,item,aux,{head} contains ingredients recognized in Korea for {tails},{tail} is a Korean MFDS-recognized function of ingredients in {head}
+has_main_ingredient,item,aux,The main ingredient of {head} is {tails},{tail} is the main ingredient of {head}
+in_category,item,aux,{head} is listed in the supplement category {tails},{tail} is a supplement category that includes {head}
+in_product_family,item,aux,{head} is a size or flavor version of {tails},{tail} includes the version {head}
+in_product_line,item,aux,{head} belongs to the product line {tails},{tail} is a product line that includes {head}
+intended_for,item,aux,{head} is intended for {tails},{tail} is a target group of {head}
+made_by_brand,item,aux,{head} is made by the brand {tails},{tail} is the brand that makes {head}

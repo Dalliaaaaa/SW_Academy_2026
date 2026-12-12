@@ -1,0 +1,9 @@
+relation,head_type,tail_type,sentence,reverse_sentence
+made_by_brand,item,aux,{head} is made by {tails}.,{tail} makes {head}.
+has_main_ingredient,item,aux,The main ingredient of {head} is {tails}.,{tail} is the main ingredient of {head}.
+contains_ingredient,item,aux,{head} contains {tails}.,{tail} is in {head}.
+has_form,item,aux,{head} comes as {tails}.,{tail} is the form of {head}.
+in_category,item,aux,{head} is in {tails}.,{tail} includes {head}.
+in_product_family,item,aux,{head} belongs to {tails}.,{tail} includes {head}.
+intended_for,item,aux,{head} is made for {tails}.,{tail} is the target of {head}.
+complements,aux,aux,{head} is often taken with {tails}.,{tail} is often taken with {head}.

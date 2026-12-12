@@ -1,0 +1,291 @@
+source_type,source,goal_id,basis
+kr_function,antioxidant,antioxidant,mfds_tag
+kr_function,blood cholesterol,heart_circulation,mfds_tag
+kr_function,blood circulation,heart_circulation,mfds_tag
+kr_function,blood health,blood,mfds_tag
+kr_function,blood pressure,heart_circulation,mfds_tag
+kr_function,blood sugar,blood_sugar,mfds_tag
+kr_function,blood triglycerides,heart_circulation,mfds_tag
+kr_function,body fat reduction,weight,mfds_tag
+kr_function,bone health,bone,mfds_tag
+kr_function,energy metabolism,energy,mfds_tag
+kr_function,eye health,eye,mfds_tag
+kr_function,fatigue,energy,mfds_tag
+kr_function,gut health,digestive,mfds_tag
+kr_function,hair skin nails,skin_hair,mfds_tag
+kr_function,immune function,immune,mfds_tag
+kr_function,joint health,joint,mfds_tag
+kr_function,liver health,liver,mfds_tag
+kr_function,memory,brain,mfds_tag
+kr_function,muscle and nerve function,muscle,mfds_tag
+kr_function,muscle recovery,muscle,mfds_tag
+kr_function,muscle strength,muscle,mfds_tag
+kr_function,oral health,oral,mfds_tag
+kr_function,prenatal health,womens,mfds_tag
+kr_function,prostate health,mens,mfds_tag
+kr_function,skin health,skin_hair,mfds_tag
+kr_function,sleep,sleep,mfds_tag
+kr_function,stress,stress_mood,mfds_tag
+kr_function,thyroid health,thyroid,mfds_tag
+kr_function,urinary tract health,urinary,mfds_tag
+kr_function,mood,stress_mood,mfds_tag
+kr_function,respiratory health,respiratory,mfds_tag
+kr_function,womens health,womens,mfds_tag
+kr_function,mens health,mens,mfds_tag
+kr_function,energy,energy,mfds_tag
+kr_function,hydration,hydration,mfds_tag
+benefit,antioxidant,antioxidant,seller_claim
+benefit,blood sugar,blood_sugar,seller_claim
+benefit,bone health,bone,seller_claim
+benefit,brain health,brain,seller_claim
+benefit,digestive health,digestive,seller_claim
+benefit,energy,energy,seller_claim
+benefit,eye health,eye,seller_claim
+benefit,fertility and prenatal,womens,seller_claim
+benefit,heart health,heart_circulation,seller_claim
+benefit,hormone balance,womens,seller_claim
+benefit,immune support,immune,seller_claim
+benefit,joint health,joint,seller_claim
+benefit,liver health and detox,liver,seller_claim
+benefit,muscle and recovery,muscle,seller_claim
+benefit,prostate health,mens,seller_claim
+benefit,"skin, hair and nails",skin_hair,seller_claim
+benefit,sleep,sleep,seller_claim
+benefit,stress and mood,stress_mood,seller_claim
+benefit,urinary tract health,urinary,seller_claim
+benefit,weight management,weight,seller_claim
+ingredient,vitamin_a,eye,mfds_tag
+ingredient,vitamin_a,skin_hair,mfds_tag
+ingredient,beta_carotene,eye,mfds_tag
+ingredient,beta_carotene,skin_hair,mfds_tag
+ingredient,vitamin_b1,energy,mfds_tag
+ingredient,vitamin_b2,energy,mfds_tag
+ingredient,niacin,energy,mfds_tag
+ingredient,pantothenic_acid,energy,mfds_tag
+ingredient,vitamin_b6,energy,mfds_tag
+ingredient,biotin,energy,mfds_tag
+ingredient,biotin,skin_hair,mfds_tag
+ingredient,folate,blood,mfds_tag
+ingredient,folate,womens,mfds_tag
+ingredient,vitamin_b12,blood,mfds_tag
+ingredient,vitamin_b12,energy,mfds_tag
+ingredient,vitamin_b_complex,energy,mfds_tag
+ingredient,vitamin_c,antioxidant,mfds_tag
+ingredient,vitamin_c,immune,mfds_tag
+ingredient,vitamin_d,bone,mfds_tag
+ingredient,vitamin_e,antioxidant,mfds_tag
+ingredient,vitamin_k,bone,mfds_tag
+ingredient,vitamin_k,blood,mfds_tag
+ingredient,calcium,bone,mfds_tag
+ingredient,magnesium,energy,mfds_tag
+ingredient,magnesium,muscle,mfds_tag
+ingredient,zinc,immune,mfds_tag
+ingredient,iron,blood,mfds_tag
+ingredient,iron,energy,mfds_tag
+ingredient,selenium,antioxidant,mfds_tag
+ingredient,iodine,thyroid,mfds_tag
+ingredient,iodine,energy,mfds_tag
+ingredient,copper,blood,mfds_tag
+ingredient,copper,antioxidant,mfds_tag
+ingredient,manganese,bone,mfds_tag
+ingredient,manganese,energy,mfds_tag
+ingredient,chromium,blood_sugar,mfds_tag
+ingredient,potassium,muscle,mfds_tag
+ingredient,molybdenum,energy,mfds_tag
+ingredient,boron,bone,mfds_tag
+ingredient,omega_3,heart_circulation,mfds_tag
+ingredient,omega_3,heart_circulation,mfds_tag
+ingredient,omega_3,eye,mfds_tag
+ingredient,gamma_linolenic_acid,heart_circulation,mfds_tag
+ingredient,gamma_linolenic_acid,skin_hair,mfds_tag
+ingredient,lutein,eye,mfds_tag
+ingredient,astaxanthin,eye,mfds_tag
+ingredient,astaxanthin,antioxidant,mfds_tag
+ingredient,probiotics,digestive,mfds_tag
+ingredient,prebiotics,digestive,mfds_tag
+ingredient,psyllium,digestive,mfds_tag
+ingredient,psyllium,heart_circulation,mfds_tag
+ingredient,coq10,antioxidant,mfds_tag
+ingredient,coq10,heart_circulation,mfds_tag
+ingredient,milk_thistle,liver,mfds_tag
+ingredient,red_ginseng,immune,mfds_tag
+ingredient,red_ginseng,energy,mfds_tag
+ingredient,red_ginseng,heart_circulation,mfds_tag
+ingredient,red_ginseng,brain,mfds_tag
+ingredient,red_ginseng,antioxidant,mfds_tag
+ingredient,glucosamine,joint,mfds_tag
+ingredient,chondroitin,joint,mfds_tag
+ingredient,msm,joint,mfds_tag
+ingredient,collagen,skin_hair,mfds_tag
+ingredient,hyaluronic_acid,skin_hair,mfds_tag
+ingredient,saw_palmetto,mens,mfds_tag
+ingredient,garcinia,weight,mfds_tag
+ingredient,green_tea_extract,antioxidant,mfds_tag
+ingredient,green_tea_extract,weight,mfds_tag
+ingredient,green_tea_extract,heart_circulation,mfds_tag
+ingredient,turmeric,antioxidant,mfds_tag
+ingredient,turmeric,joint,mfds_tag
+ingredient,ginkgo,brain,mfds_tag
+ingredient,ginkgo,heart_circulation,mfds_tag
+ingredient,elderberry,immune,mfds_tag
+ingredient,echinacea,immune,mfds_tag
+ingredient,ashwagandha,stress_mood,mfds_tag
+ingredient,rhodiola,stress_mood,mfds_tag
+ingredient,rhodiola,energy,mfds_tag
+ingredient,valerian,sleep,mfds_tag
+ingredient,chamomile,sleep,mfds_tag
+ingredient,l_theanine,stress_mood,mfds_tag
+ingredient,l_theanine,sleep,mfds_tag
+ingredient,gaba,sleep,mfds_tag
+ingredient,gaba,stress_mood,mfds_tag
+ingredient,five_htp,stress_mood,mfds_tag
+ingredient,five_htp,sleep,mfds_tag
+ingredient,l_arginine,heart_circulation,mfds_tag
+ingredient,l_carnitine,weight,mfds_tag
+ingredient,l_carnitine,energy,mfds_tag
+ingredient,l_glutamine,digestive,mfds_tag
+ingredient,l_glutamine,muscle,mfds_tag
+ingredient,nac,antioxidant,mfds_tag
+ingredient,nac,respiratory,mfds_tag
+ingredient,creatine,muscle,mfds_tag
+ingredient,bcaa,muscle,mfds_tag
+ingredient,alpha_lipoic_acid,antioxidant,mfds_tag
+ingredient,alpha_lipoic_acid,blood_sugar,mfds_tag
+ingredient,resveratrol,antioxidant,mfds_tag
+ingredient,quercetin,antioxidant,mfds_tag
+ingredient,quercetin,immune,mfds_tag
+ingredient,berberine,blood_sugar,mfds_tag
+ingredient,apple_cider_vinegar,weight,mfds_tag
+ingredient,apple_cider_vinegar,digestive,mfds_tag
+ingredient,spirulina,skin_hair,mfds_tag
+ingredient,spirulina,antioxidant,mfds_tag
+ingredient,spirulina,heart_circulation,mfds_tag
+ingredient,chlorella,skin_hair,mfds_tag
+ingredient,chlorella,antioxidant,mfds_tag
+ingredient,chlorella,immune,mfds_tag
+ingredient,chlorella,heart_circulation,mfds_tag
+ingredient,propolis,antioxidant,mfds_tag
+ingredient,propolis,oral,mfds_tag
+ingredient,royal_jelly,immune,mfds_tag
+ingredient,royal_jelly,energy,mfds_tag
+ingredient,cranberry,urinary,mfds_tag
+ingredient,black_cohosh,womens,mfds_tag
+ingredient,dim,womens,mfds_tag
+ingredient,keratin,skin_hair,mfds_tag
+ingredient,garlic,heart_circulation,mfds_tag
+ingredient,garlic,immune,mfds_tag
+ingredient,ginger,digestive,mfds_tag
+ingredient,cinnamon,blood_sugar,mfds_tag
+ingredient,maca,energy,mfds_tag
+ingredient,maca,mens,common_use_draft
+ingredient,maca,womens,common_use_draft
+ingredient,tongkat_ali,mens,mfds_tag
+ingredient,fenugreek,mens,mfds_tag
+ingredient,beet_root,heart_circulation,mfds_tag
+ingredient,beet_root,energy,mfds_tag
+ingredient,lion_s_mane,brain,mfds_tag
+ingredient,reishi,immune,mfds_tag
+ingredient,cordyceps,energy,mfds_tag
+ingredient,mushroom_blend,immune,mfds_tag
+ingredient,digestive_enzymes,digestive,mfds_tag
+ingredient,nattokinase,heart_circulation,mfds_tag
+ingredient,melatonin,sleep,mfds_tag
+ingredient,yohimbe,mens,common_use_draft
+ingredient,st_johns_wort,stress_mood,mfds_tag
+ingredient,electrolytes,hydration,mfds_tag
+ingredient,multivitamin,energy,mfds_tag
+ingredient,greens_blend,antioxidant,mfds_tag
+ingredient,aloe_vera,digestive,common_use_draft
+ingredient,mct_oil,energy,common_use_draft
+ingredient,mct_oil,weight,common_use_draft
+ingredient,colloidal_silver,immune,common_use_draft
+ingredient,olive_leaf,immune,common_use_draft
+ingredient,black_seed,immune,common_use_draft
+ingredient,red_yeast_rice,heart_circulation,common_use_draft
+ingredient,green_coffee,weight,common_use_draft
+ingredient,activated_charcoal,digestive,common_use_draft
+ingredient,kava,stress_mood,common_use_draft
+ingredient,licorice,digestive,common_use_draft
+ingredient,tart_cherry,sleep,common_use_draft
+ingredient,tart_cherry,joint,common_use_draft
+ingredient,oregano_oil,immune,common_use_draft
+ingredient,sea_moss,thyroid,common_use_draft
+ingredient,sea_moss,immune,common_use_draft
+ingredient,grape_seed,antioxidant,common_use_draft
+ingredient,grape_seed,heart_circulation,common_use_draft
+ingredient,coconut_oil,energy,common_use_draft
+ingredient,chlorophyll,digestive,common_use_draft
+ingredient,slippery_elm,digestive,common_use_draft
+ingredient,cats_claw,immune,common_use_draft
+ingredient,cats_claw,joint,common_use_draft
+ingredient,burdock,liver,common_use_draft
+ingredient,burdock,skin_hair,common_use_draft
+ingredient,astragalus,immune,common_use_draft
+ingredient,bee_pollen,energy,common_use_draft
+ingredient,bee_pollen,immune,common_use_draft
+ingredient,holy_basil,stress_mood,common_use_draft
+ingredient,nettle,mens,common_use_draft
+ingredient,nettle,urinary,common_use_draft
+ingredient,gotu_kola,brain,common_use_draft
+ingredient,gotu_kola,skin_hair,common_use_draft
+ingredient,lecithin,brain,common_use_draft
+ingredient,lecithin,liver,common_use_draft
+ingredient,neem,skin_hair,common_use_draft
+ingredient,neem,oral,common_use_draft
+ingredient,alpha_gpc,brain,common_use_draft
+ingredient,choline,brain,common_use_draft
+ingredient,choline,liver,common_use_draft
+ingredient,inositol,womens,common_use_draft
+ingredient,inositol,stress_mood,common_use_draft
+ingredient,cla,weight,common_use_draft
+ingredient,fadogia,mens,common_use_draft
+ingredient,raspberry_ketone,weight,common_use_draft
+ingredient,dandelion,liver,common_use_draft
+ingredient,dandelion,urinary,common_use_draft
+ingredient,cayenne,heart_circulation,common_use_draft
+ingredient,cayenne,weight,common_use_draft
+ingredient,moringa,energy,common_use_draft
+ingredient,moringa,antioxidant,common_use_draft
+ingredient,bilberry,eye,common_use_draft
+ingredient,lysine,immune,common_use_draft
+ingredient,taurine,energy,common_use_draft
+ingredient,taurine,heart_circulation,common_use_draft
+ingredient,glycine,sleep,common_use_draft
+ingredient,tyrosine,brain,common_use_draft
+ingredient,tyrosine,thyroid,common_use_draft
+ingredient,citrulline,heart_circulation,common_use_draft
+ingredient,citrulline,muscle,common_use_draft
+ingredient,brewers_yeast,womens,common_use_draft
+ingredient,brewers_yeast,energy,common_use_draft
+ingredient,flaxseed,heart_circulation,common_use_draft
+ingredient,flaxseed,digestive,common_use_draft
+ingredient,sea_buckthorn,skin_hair,common_use_draft
+ingredient,pine_bark,heart_circulation,common_use_draft
+ingredient,pine_bark,antioxidant,common_use_draft
+ingredient,mullein,respiratory,common_use_draft
+ingredient,horsetail,skin_hair,common_use_draft
+ingredient,horsetail,bone,common_use_draft
+ingredient,marshmallow_root,digestive,common_use_draft
+ingredient,marshmallow_root,respiratory,common_use_draft
+ingredient,schisandra,liver,common_use_draft
+ingredient,schisandra,stress_mood,common_use_draft
+ingredient,eleuthero,energy,common_use_draft
+ingredient,eleuthero,stress_mood,common_use_draft
+ingredient,shilajit,energy,common_use_draft
+ingredient,shilajit,mens,common_use_draft
+ingredient,serrapeptase,joint,common_use_draft
+ingredient,vitex,womens,common_use_draft
+ingredient,dong_quai,womens,common_use_draft
+ingredient,red_clover,womens,common_use_draft
+ingredient,hawthorn,heart_circulation,common_use_draft
+ingredient,boswellia,joint,common_use_draft
+ingredient,colostrum,immune,common_use_draft
+ingredient,colostrum,digestive,common_use_draft
+ingredient,beef_liver,blood,common_use_draft
+ingredient,beef_liver,energy,common_use_draft
+ingredient,uva_ursi,urinary,common_use_draft
+ingredient,white_willow,joint,common_use_draft
+ingredient,pau_d_arco,immune,common_use_draft
+ingredient,goldenseal,immune,common_use_draft
+ingredient,wormwood,digestive,common_use_draft
+ingredient,black_walnut,digestive,common_use_draft

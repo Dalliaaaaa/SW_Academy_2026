@@ -1,0 +1,106 @@
+{
+  "modelVersion": "20261208-212522_spike",
+  "dataset": "supplement_v2",
+  "createdAt": "2026-12-09T14:40:35+09:00",
+  "vector": "사용자 프로필 텍스트의 투영 벡터 (export/user_emb.f32와 다른 벡터)",
+  "method": "학습 20261208-212522_spike의 best.pth(epoch 220)에서 사용자 텍스트 투영망(1024→1024, ReLU, →64)의 마지막 층 출력을 dropout을 끄고 계산한 뒤 L2 정규화함. 입력은 프로필 글의 princeton-nlp/sup-simcse-roberta-large CLS(첫 토큰 자리의 마지막 층 출력) 벡터(1024차원, 정규화 안 함, 최대 512토큰)",
+  "normalized": true,
+  "score": "cosine",
+  "scoreNote": "길이 1인 벡터라 내적 = 코사인. 같은 학습(modelVersion)의 투영 벡터끼리 비교한다: 사용자끼리, 또는 같은 학습의 상품 투영 벡터(export_text/text_proj_item.npz), aux 투영 벡터(export_text_aux/text_proj_aux.npz)와. 정렬 학습이 사용자와 KG 노드(상품, aux)를 섞어 뽑아, 투영 벡터끼리의 코사인을 학습 벡터끼리의 코사인에 맞추도록 학습했다. 다른 학습의 투영 벡터, export/의 학습 벡터(user_emb.f32, item_emb.f32, aux_emb.f32)와는 섞어 내적하지 않는다",
+  "dtype": "float32",
+  "byteOrder": "little",
+  "layout": "row-major",
+  "dim": 64,
+  "users": {
+    "vectors": "user_text_emb.f32",
+    "ids": "user_ids.txt",
+    "rows": 15593
+  },
+  "idsNote": "ids 파일의 n번째 줄이 벡터 파일 n번째 행의 원래 ID다 (원본 데이터의 user_id). export/user_ids.txt와 같은 순서",
+  "projection": {
+    "weights": "text_proj_user.npz",
+    "script": "project_text.py",
+    "formula": "v = W2 · relu(W1 · x + b1) + b2, 그 뒤 v / |v|  (x = 인코더 벡터)",
+    "shapes": {
+      "w1": [
+        1024,
+        1024
+      ],
+      "b1": [
+        1024
+      ],
+      "w2": [
+        64,
+        1024
+      ],
+      "b2": [
+        64
+      ]
+    },
+    "encoder": {
+      "model": "princeton-nlp/sup-simcse-roberta-large",
+      "revision": "96d164d9950b72f4ce179cb1eb3414de0910953f",
+      "weights_file": "pytorch_model.bin",
+      "weights_sha256": "b97bbd5aa01a5ab66f6e2d8bb96bb78aa01f81238787cfa9dc28b3f950f3da78",
+      "pooling": "cls",
+      "normalize": false,
+      "max_length": 512,
+      "dtype": "float32"
+    }
+  },
+  "encoderVectors": {
+    "vectors": "user_text_encoder.f32",
+    "rows": 15593,
+    "dim": 1024,
+    "normalized": false,
+    "score": "cosine",
+    "note": "프로필 글을 인코더(projection.encoder 설정)에 넣은 벡터 = 투영 전의 입력 x. 학습이 쓴 그 벡터(임베딩 파일)다. 새 글(예: 검색 질문)은 project_text.py --encoder-only로 같은 설정의 벡터를 만들어 이 벡터와 코사인으로 비교한다 (normalized가 false이면 각 벡터를 길이로 나눈 뒤 내적). 학습과 무관한 인코더 공간의 비교이므로 투영 벡터, export/의 학습 벡터와는 섞어 비교하지 않는다"
+  },
+  "profilePrompt": {
+    "file": "profile_prompt.md",
+    "examples": [
+      "AG5QEQ765PGEW3SGPCHHZ5UYVVPA",
+      "AHG5EMMCNZRIDWAWKFBF2FLRS6CQ",
+      "AGUDWFY72RE7J7HDJQWVS2PHC5YA",
+      "AGJ55KRH6CMRAY6CKMUZPV5RF4GA",
+      "AHQ636JWMFQ2Q6DO52PJ3U5M2CVA"
+    ]
+  },
+  "source": {
+    "run": "data/supplement_v2/train/20261208-212522_spike",
+    "prepVersion": "v1",
+    "profileVersion": "v1_claude-haiku-5-5",
+    "embedding": "simcse-roberta-large",
+    "profileTexts": "llm/user_llm_profiles.jsonl",
+    "config": "spike.json",
+    "bestEpoch": 220,
+    "trainGitCommit": "a7e0a62481825b8a45b192c00657ee129e3e5149"
+  },
+  "export": {
+    "tool": "tools/export_text_vectors.py",
+    "gitCommit": "aa61e3ab4afb0b017737abbdb74c36437e237c5c",
+    "gitDirty": false
+  },
+  "check": {
+    "encoderFromFile": {
+      "maxAbsDiff": 0.0
+    },
+    "fromWeights": {
+      "maxAbsDiff": 0.0,
+      "tolerance": 1e-06
+    },
+    "fromTexts": {
+      "maxAbsDiff": 0.0,
+      "encoderMaxAbsDiff": 0.0,
+      "tolerance": 0.0001
+    }
+  },
+  "sha256": {
+    "user_text_emb.f32": "sha256:562280338787d3e860b94902c6efc86b752116af5c7e3b7377f251ae6c644c5c",
+    "user_ids.txt": "sha256:342bd3ea6e5905b6a5a96c986a57c8456fabcbcc1bba1d16f70d45028a5f1ff8",
+    "text_proj_user.npz": "sha256:f3d44b008c947b8de03fcab6cc7a6b11f3819eebbef9d72919024b3297807e25",
+    "project_text.py": "sha256:c7091e725ac716ed9acff565734876bf1219f54baa4977f20bdbc861d753713a",
+    "profile_prompt.md": "sha256:a8816042d90b9774d7f89d7a01800e4585439afca7dc7bb75e16ed989d82d69c",
+    "user_text_encoder.f32": "sha256:8b9946c6d5e9003f962bb5ed9f5431a17e0582416680f2b24d54f49420100bac"
+  }
+}

@@ -1,0 +1,166 @@
+ingredient_id,name_en,category,synonyms,name_ko,kr_status,kr_function_tags,mfds_function_ko,review_status
+vitamin_a,Vitamin A,vitamin,vitamin a|retinol|retinyl palmitate|retinyl acetate,비타민 A,hfood_notified,eye health|skin health,어두운 곳에서 시각 적응을 위해 필요; 피부와 점막을 형성하고 기능을 유지하는데 필요; 상피세포의 성장과 발달에 필요,seed
+beta_carotene,Beta-Carotene,vitamin,beta carotene|beta-carotene|b-carotene,베타카로틴,hfood_notified,eye health|skin health,어두운 곳에서 시각 적응을 위해 필요; 피부와 점막을 형성하고 기능을 유지하는데 필요; 상피세포의 성장과 발달에 필요,seed
+vitamin_b1,Vitamin B1 (Thiamine),vitamin,vitamin b1|thiamine|thiamin|benfotiamine,비타민 B1,hfood_notified,energy metabolism,탄수화물과 에너지 대사에 필요,seed
+vitamin_b2,Vitamin B2 (Riboflavin),vitamin,vitamin b2|riboflavin,비타민 B2,hfood_notified,energy metabolism,체내 에너지 생성에 필요,seed
+niacin,Niacin (Vitamin B3),vitamin,niacin|vitamin b3|niacinamide|nicotinamide|nicotinic acid,나이아신,hfood_notified,energy metabolism,체내 에너지 생성에 필요,seed
+pantothenic_acid,Pantothenic Acid (Vitamin B5),vitamin,pantothenic acid|vitamin b5|calcium pantothenate|pantethine,판토텐산,hfood_notified,energy metabolism,지방 탄수화물 단백질 대사와 에너지 생성에 필요,seed
+vitamin_b6,Vitamin B6,vitamin,vitamin b6|pyridoxine|pyridoxal 5' phosphate|pyridoxal 5 phosphate|p5p,비타민 B6,hfood_notified,energy metabolism,단백질 및 아미노산 이용에 필요; 혈액의 호모시스테인 수준을 정상으로 유지하는데 필요,seed
+biotin,Biotin (Vitamin B7),vitamin,biotin|vitamin b7|vitamin h,비오틴,hfood_notified,energy metabolism|hair skin nails,지방 탄수화물 단백질 대사와 에너지 생성에 필요,seed
+folate,Folate (Vitamin B9),vitamin,folate|folic acid|vitamin b9|methylfolate|5 mthf|l methylfolate|methyl folate,엽산,hfood_notified,blood health|prenatal health,세포와 혈액생성에 필요; 태아 신경관의 정상 발달에 필요; 혈액의 호모시스테인 수준을 정상으로 유지하는데 필요,seed
+vitamin_b12,Vitamin B12,vitamin,vitamin b12|b12|cobalamin|methylcobalamin|cyanocobalamin|hydroxocobalamin|adenosylcobalamin,비타민 B12,hfood_notified,blood health|energy metabolism,정상적인 엽산 대사에 필요,seed
+vitamin_b_complex,Vitamin B Complex,vitamin,b complex|vitamin b complex|b-complex|b vitamins|super b,비타민 B 복합,unknown,energy metabolism,,seed
+vitamin_c,Vitamin C,vitamin,vitamin c|ascorbic acid|ascorbate|sodium ascorbate|calcium ascorbate|ester c|liposomal vitamin c,비타민 C,hfood_notified,antioxidant|immune function,결합조직 형성과 기능유지에 필요; 철의 흡수에 필요; 유해산소로부터 세포를 보호하는데 필요,seed
+vitamin_d,Vitamin D,vitamin,vitamin d|vitamin d3|vitamin d2|cholecalciferol|ergocalciferol|d3,비타민 D,hfood_notified,bone health,칼슘과 인이 흡수되고 이용되는데 필요; 뼈의 형성과 유지에 필요; 골다공증발생 위험 감소에 도움을 줌,seed
+vitamin_e,Vitamin E,vitamin,vitamin e|tocopherol|d alpha tocopherol|dl alpha tocopherol|mixed tocopherols|tocotrienols|tocotrienol,비타민 E,hfood_notified,antioxidant,유해산소로부터 세포를 보호하는데 필요,seed
+vitamin_k,Vitamin K,vitamin,vitamin k|vitamin k1|vitamin k2|phylloquinone|menaquinone|mk 7|mk7|mk 4,비타민 K,hfood_notified,bone health|blood health,정상적인 혈액응고에 필요; 뼈의 구성에 필요,seed
+calcium,Calcium,mineral,calcium|calcium carbonate|calcium citrate|calcium phosphate|algae calcium|coral calcium,칼슘,hfood_notified,bone health,뼈와 치아 형성에 필요; 신경과 근육 기능 유지에 필요; 정상적인 혈액응고에 필요; 골다공증발생 위험 감소에 도움을 줌,seed
+magnesium,Magnesium,mineral,magnesium|magnesium glycinate|magnesium citrate|magnesium oxide|magnesium l threonate|magnesium malate|magnesium bisglycinate|magnesium taurate,마그네슘,hfood_notified,energy metabolism|muscle and nerve function,에너지 이용에 필요; 신경과 근육 기능 유지에 필요,seed
+zinc,Zinc,mineral,zinc|zinc picolinate|zinc gluconate|zinc citrate|zinc oxide|zinc bisglycinate,아연,hfood_notified,immune function,정상적인 면역기능에 필요; 정상적인 세포분열에 필요,seed
+iron,Iron,mineral,iron|ferrous sulfate|ferrous fumarate|ferrous bisglycinate|iron bisglycinate|heme iron|carbonyl iron,철,hfood_notified,blood health|energy metabolism,체내 산소운반과 혈액생성에 필요; 에너지 생성에 필요,seed
+selenium,Selenium,mineral,selenium|selenomethionine|sodium selenite,셀레늄,hfood_notified,antioxidant,유해산소로부터 세포를 보호하는데 필요,seed
+iodine,Iodine,mineral,iodine|potassium iodide|kelp iodine,요오드,hfood_notified,thyroid health|energy metabolism,갑상선 호르몬의 합성에 필요; 에너지 생성에 필요; 신경발달에 필요,seed
+copper,Copper,mineral,copper|copper gluconate|copper bisglycinate,구리,hfood_notified,blood health|antioxidant,철의 운반과 이용에 필요; 유해산소로부터 세포를 보호하는데 필요,seed
+manganese,Manganese,mineral,manganese,망간,hfood_notified,bone health|energy metabolism,뼈 형성에 필요; 에너지 이용에 필요; 유해산소로부터 세포를 보호하는데 필요,seed
+chromium,Chromium,mineral,chromium|chromium picolinate|chromium polynicotinate,크롬,hfood_notified,blood sugar,체내 탄수화물 지방 단백질 대사에 관여,seed
+potassium,Potassium,mineral,potassium|potassium citrate|potassium chloride,칼륨,hfood_notified,muscle and nerve function,,seed
+molybdenum,Molybdenum,mineral,molybdenum,몰리브덴,hfood_notified,energy metabolism,산화 환원 효소의 활성에 필요,seed
+boron,Boron,mineral,boron,붕소,unknown,bone health,,seed
+omega_3,Omega-3 Fatty Acids (EPA/DHA),fatty_acid,omega 3|omega3|fish oil|epa|dha|krill oil|cod liver oil|algal oil|algae oil|epa and dha|docosahexaenoic acid|eicosapentaenoic acid|total omega-3 fatty acids|omega-3 fatty acids|omega 3 fatty acids|오메가3|오메가3지방산,EPA 및 DHA 함유 유지,hfood_notified,blood triglycerides|blood circulation|eye health,혈중 중성지질 개선·혈행 개선에 도움을 줄 수 있음; 건조한 눈을 개선하여 눈 건강에 도움을 줄 수 있음,seed
+gamma_linolenic_acid,Gamma-Linolenic Acid (GLA),fatty_acid,gamma linolenic acid|gla|evening primrose oil|borage oil|black currant seed oil,감마리놀렌산 함유 유지,hfood_notified,blood cholesterol|skin health,혈중 콜레스테롤 개선·혈행 개선에 도움을 줄 수 있음,seed
+lutein,Lutein,carotenoid,lutein|marigold extract|zeaxanthin|meso zeaxanthin|lutein and zeaxanthin|마리골드꽃,루테인,hfood_notified,eye health,노화로 인해 감소될 수 있는 황반색소밀도를 유지하여 눈 건강에 도움을 줄 수 있음,seed
+astaxanthin,Astaxanthin,carotenoid,astaxanthin|haematococcus,헤마토코쿠스 추출물,hfood_notified,eye health|antioxidant,눈의 피로도 개선에 도움을 줄 수 있음; 항산화에 도움을 줄 수 있음,seed
+probiotics,Probiotics,probiotic,probiotic|probiotics|lactobacillus|bifidobacterium|bifidobacteria|acidophilus|l acidophilus|saccharomyces boulardii|live cultures|cfu,프로바이오틱스,hfood_notified,gut health,유산균 증식 및 유해균 억제에 도움을 줄 수 있음; 배변활동 원활에 도움을 줄 수 있음,seed
+prebiotics,Prebiotic Fiber,fiber,prebiotic|prebiotics|inulin|fructooligosaccharides|fos|galactooligosaccharides,프락토올리고당,hfood_notified,gut health,장내 유익균의 증식 및 배변활동 원활에 도움을 줄 수 있음,seed
+psyllium,Psyllium Husk,fiber,psyllium|psyllium husk|ispaghula,차전자피식이섬유,hfood_notified,gut health|blood cholesterol,배변활동 원활에 도움을 줄 수 있음; 혈중 콜레스테롤 개선에 도움을 줄 수 있음,seed
+coq10,Coenzyme Q10,other,coq10|co q10|coenzyme q10|ubiquinol|ubiquinone|q10|코엔자임q10,코엔자임Q10,hfood_notified,antioxidant|blood pressure,항산화에 도움을 줄 수 있음; 높은 혈압 감소에 도움을 줄 수 있음,seed
+milk_thistle,Milk Thistle (Silymarin),botanical,milk thistle|silymarin|silybum marianum,밀크씨슬 추출물,hfood_notified,liver health,간 건강에 도움을 줄 수 있음,seed
+red_ginseng,Ginseng,botanical,ginseng|red ginseng|korean ginseng|panax ginseng|ginsenoside|ginsenosides|인삼,홍삼,hfood_notified,immune function|fatigue|blood circulation|memory|antioxidant,면역력 증진; 피로개선; 혈소판 응집억제를 통한 혈액흐름; 기억력 개선; 항산화에 도움을 줄 수 있음,seed
+glucosamine,Glucosamine,other,glucosamine|glucosamine sulfate|glucosamine hcl|glucosamine hydrochloride,글루코사민,hfood_notified,joint health,관절 및 연골 건강에 도움을 줄 수 있음,seed
+chondroitin,Chondroitin,other,chondroitin|chondroitin sulfate,뮤코다당·단백,hfood_notified,joint health,관절 및 연골 건강에 도움을 줄 수 있음,seed
+msm,MSM (Methylsulfonylmethane),other,msm|methylsulfonylmethane,MSM(디메틸설폰),hfood_individual,joint health,관절 및 연골 건강에 도움을 줄 수 있음,seed
+collagen,Collagen,protein,collagen|collagen peptides|hydrolyzed collagen|marine collagen|bovine collagen,콜라겐,hfood_individual,skin health,,seed
+hyaluronic_acid,Hyaluronic Acid,other,hyaluronic acid|sodium hyaluronate,히알루론산,hfood_individual,skin health,,seed
+saw_palmetto,Saw Palmetto,botanical,saw palmetto|serenoa repens,쏘팔메토 열매 추출물,hfood_notified,prostate health,전립선 건강의 유지에 도움을 줄 수 있음,seed
+garcinia,Garcinia Cambogia (HCA),botanical,garcinia|garcinia cambogia|hydroxycitric acid|hca,가르시니아캄보지아 추출물,hfood_notified,body fat reduction,탄수화물이 지방으로 합성되는 것을 억제하여 체지방 감소에 도움을 줄 수 있음,seed
+green_tea_extract,Green Tea Extract (EGCG),botanical,green tea extract|green tea|egcg|catechins,녹차추출물,hfood_notified,antioxidant|body fat reduction|blood cholesterol,항산화·체지방 감소·혈중 콜레스테롤 개선에 도움을 줄 수 있음,seed
+turmeric,Turmeric (Curcumin),botanical,turmeric|curcumin|curcuminoids|curcuma longa|커큐민|커큐미노이드,강황 추출물,hfood_individual,antioxidant|joint health,,seed
+ginkgo,Ginkgo Biloba,botanical,ginkgo|ginkgo biloba,은행잎 추출물,hfood_notified,memory|blood circulation,기억력 개선·혈행 개선에 도움을 줄 수 있음,seed
+elderberry,Elderberry,botanical,elderberry|sambucus|black elderberry,엘더베리,unknown,immune function,,seed
+echinacea,Echinacea,botanical,echinacea,에키네시아,unknown,immune function,,seed
+ashwagandha,Ashwagandha,botanical,ashwagandha|withania somnifera|ksm 66|ksm-66|sensoril,아쉬와간다,unknown,stress,,seed
+rhodiola,Rhodiola Rosea,botanical,rhodiola|rhodiola rosea,홍경천 추출물,hfood_individual,stress|fatigue,,seed
+valerian,Valerian Root,botanical,valerian|valerian root,발레리안,unknown,sleep,,seed
+chamomile,Chamomile,botanical,chamomile,캐모마일,general_food,sleep,,seed
+l_theanine,L-Theanine,amino_acid,l theanine|theanine|suntheanine,L-테아닌,hfood_individual,stress|sleep,스트레스로 인한 긴장완화에 도움을 줄 수 있음,seed
+gaba,GABA,amino_acid,gaba|gamma aminobutyric acid,GABA,unknown,sleep|stress,,seed
+five_htp,5-HTP,amino_acid,5 htp|5-htp|5 hydroxytryptophan|griffonia,5-HTP,unknown,mood|sleep,,seed
+l_arginine,L-Arginine,amino_acid,l arginine|arginine,L-아르기닌,hfood_individual,blood circulation,,seed
+l_carnitine,L-Carnitine,amino_acid,l carnitine|carnitine|acetyl l carnitine|alcar,L-카르니틴 타르트레이트,hfood_individual,body fat reduction|energy metabolism,,seed
+l_glutamine,L-Glutamine,amino_acid,l glutamine|glutamine,L-글루타민,general_food,gut health|muscle recovery,,seed
+nac,N-Acetyl Cysteine (NAC),amino_acid,n acetyl cysteine|n-acetyl cysteine|n acetyl l cysteine|nac,N-아세틸시스테인,drug_in_kr,antioxidant|respiratory health,,seed
+creatine,Creatine,amino_acid,creatine|creatine monohydrate,크레아틴,hfood_individual,muscle strength,,seed
+bcaa,BCAA,amino_acid,bcaa|bcaas|branched chain amino acids|leucine|isoleucine|valine,BCAA,general_food,muscle recovery,,seed
+alpha_lipoic_acid,Alpha Lipoic Acid,other,alpha lipoic acid|lipoic acid|ala r lipoic acid|r lipoic acid,알파리포산,drug_in_kr,antioxidant|blood sugar,,seed
+resveratrol,Resveratrol,other,resveratrol|trans resveratrol,레스베라트롤,unknown,antioxidant,,seed
+quercetin,Quercetin,other,quercetin,퀘르세틴,unknown,antioxidant|immune function,,seed
+berberine,Berberine,botanical,berberine,베르베린,drug_in_kr,blood sugar,,seed
+apple_cider_vinegar,Apple Cider Vinegar,botanical,apple cider vinegar|acv,사과식초,general_food,body fat reduction|gut health,,seed
+spirulina,Spirulina,botanical,spirulina,스피루리나,hfood_notified,skin health|antioxidant|blood cholesterol,피부건강·항산화·혈중 콜레스테롤 개선에 도움을 줄 수 있음,seed
+chlorella,Chlorella,botanical,chlorella,클로렐라,hfood_notified,skin health|antioxidant|immune function|blood cholesterol,피부건강·항산화·면역력 증진·혈중 콜레스테롤 개선에 도움을 줄 수 있음,seed
+propolis,Propolis,other,propolis|bee propolis,프로폴리스 추출물,hfood_notified,antioxidant|oral health,항산화·구강에서의 항균작용에 도움을 줄 수 있음,seed
+royal_jelly,Royal Jelly,other,royal jelly|로열젤리,로얄젤리,hfood_notified,immune function|fatigue,면역력 증진 및 피로개선에 도움을 줄 수 있음,seed
+cranberry,Cranberry,botanical,cranberry|cranberry extract|proanthocyanidins|pacs,크랜베리 추출물,hfood_individual,urinary tract health,,seed
+black_cohosh,Black Cohosh,botanical,black cohosh,블랙 코호시,unknown,womens health,,seed
+dim,DIM (Diindolylmethane),other,dim|diindolylmethane,DIM,unknown,womens health,,seed
+keratin,Keratin,protein,keratin,케라틴,unknown,hair skin nails,,seed
+garlic,Garlic,botanical,garlic|aged garlic|allicin,마늘,general_food,blood cholesterol|immune function,,seed
+ginger,Ginger,botanical,ginger|ginger root,생강,general_food,gut health,,seed
+cinnamon,Cinnamon,botanical,cinnamon|ceylon cinnamon,계피,general_food,blood sugar,,seed
+maca,Maca Root,botanical,maca|maca root,마카,general_food,energy,,seed
+tongkat_ali,Tongkat Ali,botanical,tongkat ali|eurycoma longifolia|longjack,통캇알리,unknown,mens health,,seed
+fenugreek,Fenugreek,botanical,fenugreek,호로파,unknown,mens health,,seed
+beet_root,Beet Root,botanical,beet root|beetroot|beets,비트,general_food,blood circulation|energy,,seed
+lion_s_mane,Lion's Mane Mushroom,mushroom,lion's mane|lions mane|hericium erinaceus,노루궁뎅이버섯,general_food,memory,,seed
+reishi,Reishi Mushroom,mushroom,reishi|ganoderma|ganoderma lucidum,영지버섯,general_food,immune function,,seed
+cordyceps,Cordyceps,mushroom,cordyceps,동충하초,general_food,energy,,seed
+mushroom_blend,Mushroom Blend,mushroom,mushroom complex|mushroom blend|chaga|turkey tail,버섯 혼합,general_food,immune function,,seed
+digestive_enzymes,Digestive Enzymes,enzyme,digestive enzymes|digestive enzyme|bromelain|papain|lactase|amylase|lipase|protease|cellulase,소화효소,general_food,gut health,,seed
+nattokinase,Nattokinase,enzyme,nattokinase,나토키나제,general_food,blood circulation,,seed
+melatonin,Melatonin,hormone,melatonin,멜라토닌,drug_in_kr,sleep,,seed
+dhea,DHEA,hormone,dhea|dehydroepiandrosterone,DHEA,drug_in_kr,,,seed
+yohimbe,Yohimbe (Yohimbine),botanical,yohimbe|yohimbine,요힘빈,blocked_import,,,seed
+ephedra,Ephedra (Ma Huang),botanical,ephedra|ma huang|ephedrine,마황,blocked_import,,,seed
+dmaa,"DMAA (1,3-Dimethylamylamine)",other,dmaa|1 3 dimethylamylamine|methylhexanamine|geranamine,DMAA,blocked_import,,,seed
+kratom,Kratom,botanical,kratom|mitragyna speciosa,크라톰,blocked_import,,,seed
+st_johns_wort,St. John's Wort,botanical,st john's wort|st. john's wort|st johns wort|hypericum,세인트존스워트,drug_in_kr,mood,,seed
+electrolytes,Electrolytes,mineral,electrolytes|electrolyte,전해질,general_food,hydration,,seed
+multivitamin,Multivitamin Blend,blend,multivitamin|multi vitamin|multivitamins|multimineral|multi mineral|multivitamin and mineral,종합비타민,unknown,energy metabolism,,seed
+greens_blend,Greens Superfood Blend,blend,greens powder|superfood greens|super greens|wheatgrass|barley grass,그린 혼합,general_food,antioxidant,,seed
+aloe_vera,Aloe Vera,botanical,aloe|aloe vera|aloe leaf|aloe gel,알로에 전잎,,,,auto_added
+mct_oil,MCT Oil,fatty_acid,mct oil|mct|medium chain triglycerides|caprylic acid,MCT 오일,,,,auto_added
+colloidal_silver,Colloidal Silver,mineral,colloidal silver|silver hydrosol|nano silver,콜로이드 은,,,,auto_added
+olive_leaf,Olive Leaf Extract,botanical,olive leaf|oleuropein,올리브잎 추출물,,,,auto_added
+black_seed,Black Seed (Nigella Sativa),botanical,black seed|black seed oil|nigella sativa|black cumin,블랙시드,,,,auto_added
+red_yeast_rice,Red Yeast Rice,botanical,red yeast rice|monascus,홍국,,,,auto_added
+green_coffee,Green Coffee Bean Extract,botanical,green coffee|green coffee bean|chlorogenic acid,그린커피빈추출물,,,,auto_added
+activated_charcoal,Activated Charcoal,other,activated charcoal|charcoal,활성탄,,,,auto_added
+kava,Kava,botanical,kava|kava kava|piper methysticum,카바,,,,auto_added
+licorice,Licorice Root,botanical,licorice|licorice root|dgl|deglycyrrhizinated licorice|glycyrrhiza,감초,,,,auto_added
+tart_cherry,Tart Cherry,botanical,tart cherry|montmorency cherry|sour cherry,타트체리,,,,auto_added
+oregano_oil,Oregano Oil,botanical,oregano oil|oil of oregano|oregano,오레가노 오일,,,,auto_added
+sea_moss,Sea Moss,botanical,sea moss|irish moss|bladderwrack,씨모스,,,,auto_added
+grape_seed,Grape Seed Extract,botanical,grape seed|grapeseed|grape seed extract|opc,포도씨추출물,,,,auto_added
+coconut_oil,Coconut Oil,fatty_acid,coconut oil,코코넛 오일,,,,auto_added
+chlorophyll,Chlorophyll,botanical,chlorophyll|chlorophyllin,엽록소 함유 식물,,,,auto_added
+slippery_elm,Slippery Elm,botanical,slippery elm,슬리퍼리 엘름,,,,auto_added
+cats_claw,Cat's Claw,botanical,cat's claw|cats claw|una de gato,캣츠클로,,,,auto_added
+burdock,Burdock Root,botanical,burdock|burdock root,우엉뿌리,,,,auto_added
+astragalus,Astragalus,botanical,astragalus|astragalus root,황기,,,,auto_added
+bee_pollen,Bee Pollen,other,bee pollen,화분,,,,auto_added
+holy_basil,Holy Basil (Tulsi),botanical,holy basil|tulsi,홀리바질,,,,auto_added
+nettle,Stinging Nettle,botanical,nettle|stinging nettle|nettle leaf|nettle root,쐐기풀,,,,auto_added
+gotu_kola,Gotu Kola,botanical,gotu kola|centella asiatica,병풀,,,,auto_added
+lecithin,Lecithin,other,lecithin|sunflower lecithin|soy lecithin,레시틴,,,,auto_added
+neem,Neem,botanical,neem|neem leaf,님,,,,auto_added
+alpha_gpc,Alpha-GPC,amino_acid,alpha gpc|alphagpc|glycerylphosphorylcholine|choline alfoscerate,알파GPC,,,,auto_added
+choline,Choline,vitamin,choline|choline bitartrate|citicoline|cdp choline,콜린,,,,auto_added
+inositol,Inositol,vitamin,inositol|myo inositol|d chiro inositol,이노시톨,,,,auto_added
+cla,Conjugated Linoleic Acid (CLA),fatty_acid,cla|conjugated linoleic acid,공액리놀레산,,,,auto_added
+fadogia,Fadogia Agrestis,botanical,fadogia|fadogia agrestis,파도기아,,,,auto_added
+raspberry_ketone,Raspberry Ketone,other,raspberry ketone|raspberry ketones,라즈베리케톤,,,,auto_added
+dandelion,Dandelion Root,botanical,dandelion|dandelion root,민들레,,,,auto_added
+cayenne,Cayenne Pepper,botanical,cayenne|cayenne pepper|capsaicin,카옌페퍼,,,,auto_added
+moringa,Moringa,botanical,moringa|moringa oleifera,모링가,,,,auto_added
+bilberry,Bilberry,botanical,bilberry,빌베리,,,,auto_added
+lysine,L-Lysine,amino_acid,lysine|l lysine,라이신,,,,auto_added
+taurine,Taurine,amino_acid,taurine,타우린,,,,auto_added
+glycine,Glycine,amino_acid,glycine,글리신,,,,auto_added
+tyrosine,L-Tyrosine,amino_acid,tyrosine|l tyrosine|n acetyl l tyrosine,타이로신,,,,auto_added
+citrulline,L-Citrulline,amino_acid,citrulline|l citrulline,시트룰린,,,,auto_added
+brewers_yeast,Brewer's Yeast,other,brewer's yeast|brewers yeast|nutritional yeast,맥주효모,,,,auto_added
+flaxseed,Flaxseed,fiber,flaxseed|flax seed|flaxseed oil|linseed|아마인,아마씨,,,,auto_added
+sea_buckthorn,Sea Buckthorn,botanical,sea buckthorn,비타민나무,,,,auto_added
+pine_bark,Pine Bark Extract,botanical,pine bark|pycnogenol,소나무껍질추출물,,,,auto_added
+mullein,Mullein,botanical,mullein|mullein leaf,멀레인,,,,auto_added
+horsetail,Horsetail,botanical,horsetail,쇠뜨기,,,,auto_added
+marshmallow_root,Marshmallow Root,botanical,marshmallow root,마시멜로 뿌리,,,,auto_added
+schisandra,Schisandra,botanical,schisandra|schizandra,오미자,,,,auto_added
+eleuthero,Eleuthero (Siberian Ginseng),botanical,eleuthero|siberian ginseng|acanthopanax,가시오갈피,,,,auto_added
+shilajit,Shilajit,other,shilajit,실라짓,,,,auto_added
+serrapeptase,Serrapeptase,enzyme,serrapeptase|serratiopeptidase,세라펩타아제,,,,auto_added
+vitex,Vitex (Chasteberry),botanical,vitex|chasteberry|chaste tree,비텍스,,,,auto_added
+dong_quai,Dong Quai,botanical,dong quai|angelica sinensis,당귀,,,,auto_added
+red_clover,Red Clover,botanical,red clover,레드클로버,,,,auto_added
+hawthorn,Hawthorn,botanical,hawthorn|hawthorn berry,산사,,,,auto_added
+boswellia,Boswellia,botanical,boswellia|frankincense extract,보스웰리아,,,,auto_added
+colostrum,Colostrum,protein,colostrum,초유,,,,auto_added
+beef_liver,Beef Liver (Desiccated),protein,beef liver|desiccated liver|liver capsules,소간,,,,auto_added
+uva_ursi,Uva Ursi,botanical,uva ursi|bearberry,우바우르시,,,,auto_added
+white_willow,White Willow Bark,botanical,white willow|willow bark,버드나무껍질,,,,auto_added
+feverfew,Feverfew,botanical,feverfew,피버퓨,,,,auto_added
+butterbur,Butterbur,botanical,butterbur|petasites,버터버,,,,auto_added
+pau_d_arco,Pau d'Arco,botanical,pau d'arco|pau d arco|taheebo,파우다르코,,,,auto_added
+goldenseal,Goldenseal,botanical,goldenseal|golden seal,골든씰,,,,auto_added
+wormwood,Wormwood,botanical,wormwood|artemisia annua,쑥,,,,auto_added
+black_walnut,Black Walnut Hull,botanical,black walnut,흑호두,,,,auto_added

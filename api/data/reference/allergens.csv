@@ -1,0 +1,17 @@
+allergen_id,name_ko,ingredient_id,title_keywords,level,note
+shellfish,갑각류,glucosamine,,check,글루코사민은 게·새우 껍질에서 얻는 경우가 많음 (식물·발효 유래도 있음) → 라벨 원료 확인
+shellfish,갑각류,omega_3,krill,check,크릴오일만 해당. 성분 사전에서 크릴오일이 omega_3 에 합쳐져 있어 상품명(krill)으로 가림
+shellfish,갑각류,,chitosan|shellfish|shrimp|crab|lobster,check,상품명으로만 가림
+fish,생선,omega_3,fish oil|cod liver|salmon oil|anchov|sardine|tuna,check,생선 유래 오메가3 (조류 유래 algal oil 은 해당 없음)
+fish,생선,collagen,marine collagen|fish collagen,check,해양 콜라겐만 해당
+bee,꿀·벌 제품,propolis,,check,
+bee,꿀·벌 제품,royal_jelly,,check,
+bee,꿀·벌 제품,bee_pollen,,check,
+bee,꿀·벌 제품,,honey|manuka,check,상품명으로만 가림
+soy,대두,lecithin,soy,check,대두 레시틴만 해당 (해바라기 레시틴은 아님)
+soy,대두,,soy|soybean|isoflavone,check,상품명으로만 가림
+milk,우유,colostrum,,check,
+milk,우유,,whey|casein|milk|lactoferrin,check,상품명으로만 가림
+tree_nut,견과류,black_walnut,,check,
+tree_nut,견과류,,almond|walnut|cashew|hazelnut|pecan|macadamia,check,상품명으로만 가림
+gluten,글루텐,,wheat|barley|gluten,check,상품명으로만 가림. gluten-free 표시가 있으면 제외
